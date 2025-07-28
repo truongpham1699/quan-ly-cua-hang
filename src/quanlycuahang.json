@@ -1,0 +1,91 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Phạm Minh Tuấn",
+      "username": "tuanpm",
+      "password": "tuan123",
+      "department": "Kỹ thuật",
+      "role": "Kỹ sư phần mềm",
+      "performanceScore": 8.9,
+      "reviews": [
+        {
+          "criteria": "Chất lượng công việc",
+          "score": 9,
+          "comment": "Hoàn thành đúng hạn, chất lượng cao",
+          "date": "2024-07-01T09:00:00.000Z",
+          "reviewer": "Trưởng phòng An"
+        },
+        {
+          "criteria": "Tinh thần làm việc nhóm",
+          "score": 8.5,
+          "comment": "Hợp tác tốt với đồng nghiệp",
+          "date": "2024-07-05T14:30:00.000Z",
+          "reviewer": "Trưởng nhóm Hùng"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Lê Thị Mai",
+      "username": "mailt",
+      "password": "mai123",
+      "department": "Nhân sự",
+      "role": "Chuyên viên tuyển dụng",
+      "performanceScore": 7.4,
+      "reviews": [
+        {
+          "criteria": "Tuyển dụng hiệu quả",
+          "score": 7,
+          "comment": "Cần cải thiện thời gian xử lý hồ sơ",
+          "date": "2024-06-25T10:00:00.000Z",
+          "reviewer": "Trưởng phòng Hương"
+        }
+      ]
+    },
+    {
+      "id": "71c6",
+      "name": "1",
+      "username": "121",
+      "password": "123",
+      "department": "hài",
+      "role": "nhân viên"
+    }
+  ],
+  "products": [
+    {
+      "id": "P001",
+      "name": "Laptop XYZ Pro",
+      "category": "Điện tử",
+      "price": 25000000,
+      "stock": 15,
+      "createdAt": "2024-06-01T08:00:00.000Z"
+    },
+    {
+      "id": "P002",
+      "name": "Điện thoại Smart X",
+      "category": "Điện tử",
+      "price": 15000000,
+      "stock": 30,
+      "createdAt": "2024-06-15T08:00:00.000Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "C001",
+      "name": "Nguyễn Văn A",
+      "email": "nguyenvana@example.com",
+      "phone": "0901234567",
+      "address": "123 Lê Lợi, Q.1, TP.HCM",
+      "createdAt": "2024-05-10T10:00:00.000Z"
+    },
+    {
+      "id": "C002",
+      "name": "Trần Thị B",
+      "email": "tranthib@example.com",
+      "phone": "0902345678",
+      "address": "456 Trần Hưng Đạo, Q.5, TP.HCM",
+      "createdAt": "2024-06-20T11:30:00.000Z"
+    }
+  ]
+}
